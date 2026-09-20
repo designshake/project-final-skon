@@ -1,0 +1,21 @@
+.layoutCont {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+
+  .headerCont {
+    height: 5rem;
+    flex-shrink: 0;
+  }
+
+  .mainCont {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .footerCont {
+    height: 4rem;
+    flex-shrink: 0;
+  }
+}
